@@ -81,19 +81,6 @@ Pastikan IP Address Anda sudah diizinkan di **MongoDB Atlas Network Access**:
 ---
 
 **Created by:** Ivan Dwika Bagaskara (Rain)
-
 ```
 
-***
-
-### Cara Membuat File ini di VS Code:
-1.  Klik kanan di area kosong pada menu kiri (*Explorer*).
-2.  Pilih **New File**.
-3.  Beri nama: **`README.md`**.
-4.  Paste teks di atas ke dalamnya.
-5.  Simpan (`Ctrl` + `S`).
-
-Jika kamu membukanya nanti di GitHub atau *Preview* VS Code (`Ctrl` + `Shift` + `V`), tampilannya akan otomatis menjadi rapi.
-
-```
 
