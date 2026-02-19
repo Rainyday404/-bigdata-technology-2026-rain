@@ -1,11 +1,5 @@
-Tentu, ini adalah draf **README.md** yang rapi dan profesional untuk proyekmu. Isinya sudah mencakup semua teknologi yang kamu gunakan (PySpark, MongoDB, Python 3.10) dan solusi dari masalah yang baru saja kita perbaiki (Java 17).
-
-Kamu bisa menyalin teks di bawah ini dan memasukkannya ke dalam file `README.md` di VS Code.
-
----
-
 ```markdown
-# Big Data Project: PySpark & MongoDB 🚀
+# Big Data Project: PySpark & MongoDB 
 
 Project ini adalah implementasi dasar pengolahan Big Data menggunakan **Apache Spark (PySpark)** dan integrasi database NoSQL menggunakan **MongoDB Atlas**.
 
@@ -102,3 +96,4 @@ Pastikan IP Address Anda sudah diizinkan di **MongoDB Atlas Network Access**:
 Jika kamu membukanya nanti di GitHub atau *Preview* VS Code (`Ctrl` + `Shift` + `V`), tampilannya akan otomatis menjadi rapi.
 
 ```
+
