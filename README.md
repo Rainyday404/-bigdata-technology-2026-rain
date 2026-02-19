@@ -81,6 +81,3 @@ Pastikan IP Address Anda sudah diizinkan di **MongoDB Atlas Network Access**:
 ---
 
 **Created by:** Ivan Dwika Bagaskara (Rain)
-```
-
-
